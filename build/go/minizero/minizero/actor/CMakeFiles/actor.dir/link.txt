@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../libactor.a CMakeFiles/actor.dir/actor_group.cpp.o CMakeFiles/actor.dir/base_actor.cpp.o CMakeFiles/actor.dir/gumbel_zero.cpp.o CMakeFiles/actor.dir/zero_actor.cpp.o
+/usr/bin/ranlib ../../../libactor.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../libconsole.a CMakeFiles/console.dir/console.cpp.o CMakeFiles/console.dir/mode_handler.cpp.o
+/usr/bin/ranlib ../../../libconsole.a

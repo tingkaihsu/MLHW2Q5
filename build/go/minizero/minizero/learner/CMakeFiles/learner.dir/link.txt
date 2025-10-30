@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../liblearner.a CMakeFiles/learner.dir/data_loader.cpp.o
+/usr/bin/ranlib ../../../liblearner.a
